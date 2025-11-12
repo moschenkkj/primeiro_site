@@ -1,0 +1,29 @@
+[
+    {
+        "Imagem" : "img/1.webp",
+        "Nome" : "Chevrolet Camaro",
+        "Preco" : 529.000000
+    },
+    {
+        "Imagem" : "img/2.webp",
+        "Nome" : "Ford Mustang.",
+        "Preco" : 12.99
+    },
+    {
+        "Imagem" : "img/3.webp",
+        "Nome" : "Dodge Charger",
+        "Preco" : 12.99
+    },
+    {
+        "Imagem" : "img/4.webp",
+        "Nome" : "Chevrolet Corvette.",
+        "Preco" : 12.99
+    }
+    ,
+    {
+        "Imagem" : "img/5.jpg",
+        "Nome" : "Impala.",
+        "Preco" : 12.99
+    }
+
+]

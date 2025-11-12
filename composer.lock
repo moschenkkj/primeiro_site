@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "92b55d901ae2e506dea752ff3b481cf3",
+    "content-hash": "13f310c645aea2b1642002fb90e8e897",
     "packages": [
         {
             "name": "bramus/router",
@@ -126,9 +126,7 @@
     "packages-dev": [],
     "aliases": [],
     "minimum-stability": "dev",
-    "stability-flags": {
-        "league/plates": 20
-    },
+    "stability-flags": {},
     "prefer-stable": false,
     "prefer-lowest": false,
     "platform": {

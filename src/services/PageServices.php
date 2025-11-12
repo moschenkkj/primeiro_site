@@ -20,7 +20,11 @@ class PageServices {
         }
 
         TemplateRender::run()->renderMake('pages::produtos', [
-            "produtos" => $produtos
+            "produto" => $produtos
         ]);
     }
-} // 👈 obrigatório
+    public function getHome(){
+    }
+} 
+
+?>

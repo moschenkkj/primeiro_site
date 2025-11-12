@@ -16,7 +16,7 @@
     "minimum-stability": "dev",
     "require": {
         "php": ">=8.0.0",
-        "bramus/router": "~1.6",
-        "league/plates": "v3.x-dev"
+        "bramus/router": "^1.6",
+        "league/plates": "^v3.6"
     }
 }
